@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-dotenv
+google-generativeai
+python-multipart
+pymupdf
+pillow
+groq
+nbformat
+gTTS
